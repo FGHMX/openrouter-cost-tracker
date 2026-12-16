@@ -1,9 +1,9 @@
 snapshot_date,provider,raw_provider_name,model_id,model_name,model_label,prompt_price_per_token,completion_price_per_token,prompt_cost_per_1m_tokens,completion_cost_per_1m_tokens,avg_cost_per_1m_tokens,input_weight,output_weight
+2026-12-16,Together,Together,deepseek/deepseek-v4.1-flash-1214,DeepSeek: DeepSeek V4.1 Flash 1214,DeepSeek V4.1 Flash 1214,6e-08,2.4e-07,0.06,0.24,0.15,0.5,0.5
 2026-12-16,DeepInfra,DeepInfra,deepseek/deepseek-v4.1-flash-1214,DeepSeek: DeepSeek V4.1 Flash 1214,DeepSeek V4.1 Flash 1214,9.8e-08,2.94e-07,0.098,0.29400000000000004,0.196,0.5,0.5
 2026-12-16,Weights & Biases / CoreWeave,CoreWeave,deepseek/deepseek-v4.1-flash-1214,DeepSeek: DeepSeek V4.1 Flash 1214,DeepSeek V4.1 Flash 1214,1.5e-07,6e-07,0.15,0.6,0.375,0.5,0.5
 2026-12-16,Together,Together,deepseek/deepseek-v4.1-flash-1214,DeepSeek: DeepSeek V4.1 Flash 1214,DeepSeek V4.1 Flash 1214,2.4e-07,9.6e-07,0.24,0.96,0.6,0.5,0.5
 2026-12-16,DeepInfra,DeepInfra,qwen/qwen4-35b-a3b,Qwen: Qwen4 35B A3B,Qwen4 35B A3B,6e-08,3.6e-07,0.06,0.36,0.21,0.5,0.5
-2026-12-16,Nebius,Nebius,z-ai/glm-5.4,Z.ai: GLM 5.4,GLM 5.4,1.4e-06,4.4e-06,1.4,4.4,2.9000000000000004,0.5,0.5
 2026-12-16,Together,Together,stepfun/step-5,StepFun: Step 5,Step 5,1e-06,2.7e-06,1.0,2.7,1.85,0.5,0.5
 2026-12-16,DeepInfra,DeepInfra,inclusionai/lingsante-3.1-air-vl,inclusionAI: LingSante 3.1 Air VL,LingSante 3.1 Air VL,1.2e-07,3.6e-07,0.12,0.36,0.24,0.5,0.5
 2026-12-16,DeepInfra,DeepInfra,thinkingmachines/inkling-2-mini,Thinking Machines: Inkling 2 Mini,Inkling 2 Mini,7.5e-08,3e-07,0.075,0.3,0.1875,0.5,0.5
